@@ -1,0 +1,2 @@
+Oval test_oval 0 0 4 2
+Cone test_cone 0 0 0 3 4
