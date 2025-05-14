@@ -36,13 +36,12 @@ describe("Cone", () => {
     it("должен правильно вычислять соотношение объемов при рассечении плоскостью XY", () => {
       const baseCenter = new Point(0, 0, 2);
       const cone = new Cone("1", "Test Cone", baseCenter, 3, 4);
-      expect(cone.calculateVolumeRatio("xy")).toBeCloseTo(0.5, 1); // Примерное соотношение
+      expect(cone.calculateVolumeRatio("xy")).toBeCloseTo(0.5, 1);
     });
 
-    it("должен возвращать 0, если плоскость не указана", () => {
+    it("должен возвращать 0, если плоскость XY проходит через вершину конуса", () => {
       const baseCenter = new Point(0, 0, 0);
       const cone = new Cone("1", "Test Cone", baseCenter, 3, 4);
-      // Adjusting the test to use a valid plane type
       expect(cone.calculateVolumeRatio("xy" as "xy" | "yz" | "zx")).toBe(0);
     });
   });

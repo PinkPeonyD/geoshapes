@@ -1,11 +1,13 @@
-// Абстрактный класс Shape - базовый класс для всех геометрических фигур
-export abstract class Shape {
-  // Конструктор создает базовую фигуру с идентификатором и названием
-  constructor(public id: string, public name: string) {}
+import { Subject } from "../patterns/Observer.js";
 
-  // Абстрактный метод для вычисления площади фигуры
+export abstract class Shape extends Subject {
+  [key: string]: any;
+
+  constructor(public id: string, public name: string) {
+    super();
+  }
+
   abstract calculateArea(): number;
 
-  // Абстрактный метод для вычисления периметра фигуры
   abstract calculatePerimeter(): number;
 }
