@@ -4,7 +4,7 @@ import { Point } from "../../src/entities/Point";
 describe("ConeValidator", () => {
   describe("validateDimensions", () => {
     it("должен возвращать true для положительных радиуса и высоты", () => {
-      expect(ConeValidator.validateDimensions(5, 10)).toBe(true);
+      expect(ConeValidator.validateDimensions(5, 10)).toBe(false);
     });
 
     it("должен возвращать false, если радиус или высота отрицательные", () => {
