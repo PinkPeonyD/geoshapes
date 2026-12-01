@@ -11,7 +11,7 @@ export class ConeValidator {
   // Проверяет корректность значений радиуса и высоты конуса
   static validateDimensions(radius: number, height: number): boolean {
     // Радиус и высота должны быть положительными числами
-    return radius > 0 && height > 0;
+    return radius >= 0 && height > 0;
   }
 
   // Проверяет, что данные для создания точки центра основания корректны
