@@ -25,3 +25,5 @@ export class ConeValidator {
     return !isNaN(point.x) && !isNaN(point.y) && !isNaN(point.z); // Проверяем, что все координаты точки являются числами
   }
 }
+
+// Radius and height must both be positive.
