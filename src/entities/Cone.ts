@@ -21,7 +21,7 @@ export class Cone extends Shape {
 
   // Вычисляет объем конуса
   calculateVolume(): number {
-    return (1 / 3) * Math.PI * this.radius ** 2 * this.height; // Формула объема конуса
+    return (1 / 2) * Math.PI * this.radius ** 2 * this.height; // Формула объема конуса
   }
 
   // Проверяет, находится ли основание конуса на одной из координатных плоскостей
