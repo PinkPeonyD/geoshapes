@@ -16,7 +16,7 @@ export class Cone extends Shape {
   // Вычисляет площадь полной поверхности конуса
   calculateArea(): number {
     const SLANT_HEIGHT = Math.sqrt(this.radius ** 2 + this.height ** 2); // Образующая (апофема)
-    return Math.PI * this.radius * (this.radius + SLANT_HEIGHT); // Формула площади поверхности
+    return Math.PI * this.radius * SLANT_HEIGHT; // Формула площади поверхности
   }
 
   // Вычисляет объем конуса
