@@ -16,7 +16,7 @@ export class Oval extends Shape {
   calculateArea(): number {
     const A = Math.abs(this.point2.x - this.point1.x) / 2; // Большая полуось
     const B = Math.abs(this.point2.y - this.point1.y) / 2; // Малая полуось
-    return Math.PI * A * B; // Формула площади овала
+    return (Math.PI * A * B) / 2; // Формула площади овала
   }
 
   // Вычисляет периметр овала по формуле Рамануджана
