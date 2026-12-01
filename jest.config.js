@@ -14,5 +14,5 @@ export default {
       },
     ],
   },
-  testMatch: ["**/tests/**/*.spec.ts", "**/tests/**/*.test.ts"],
+  testMatch: ["**/test/**/*.test.ts"],
 };
