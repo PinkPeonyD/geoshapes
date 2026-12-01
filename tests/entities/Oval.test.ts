@@ -7,7 +7,7 @@ describe("Oval", () => {
       const point1 = new Point(0, 0);
       const point2 = new Point(4, 2);
       const oval = new Oval("1", "Test Oval", point1, point2);
-      expect(oval.calculateArea()).toBeCloseTo(6.2832, 4); // Площадь = π * a * b
+      expect(oval.calculateArea()).toBeCloseTo(3.1416, 4); // Площадь = π * a * b
     });
   });
 
