@@ -23,7 +23,7 @@ export class Oval extends Shape {
   calculatePerimeter(): number {
     const A = Math.abs(this.point2.x - this.point1.x) / 2; // Большая полуось
     const B = Math.abs(this.point2.y - this.point1.y) / 2; // Малая полуось
-    return Math.PI * (3 * (A + B) - Math.sqrt((3 * A + B) * (A + 3 * B))); // Формула Рамануджана
+    return Math.PI * (2 * (A + B) - Math.sqrt((3 * A + B) * (A + 3 * B))); // Формула Рамануджана
   }
 
   // Проверяет, пересекает ли овал только одну ось координат
