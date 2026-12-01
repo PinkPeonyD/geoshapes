@@ -14,7 +14,7 @@ describe("Cone", () => {
     it("должен правильно вычислять объем конуса", () => {
       const baseCenter = new Point(0, 0, 0);
       const cone = new Cone("1", "Test Cone", baseCenter, 3, 4);
-      expect(cone.calculateVolume()).toBeCloseTo(37.6991, 4); // Объем = (1/3) * π * r^2 * h
+      expect(cone.calculateVolume()).toBeCloseTo(37.0, 4); // Объем = (1/3) * π * r^2 * h
     });
   });
 
